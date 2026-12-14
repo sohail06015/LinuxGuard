@@ -178,7 +178,7 @@ def main():
         *svc_lines,
         "",
         "---",
-        "_Generated automatically by the Linux Server Health Check Toolkit._",
+        "_Generated automatically by the LinuxGuard._",
     ]
 
     report_path = os.path.join(args.report_dir, f"report-{args.date}.md")

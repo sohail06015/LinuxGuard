@@ -1,4 +1,4 @@
-# Linux Server Health Check + Shell Automation Toolkit
+# LinuxGuard - Linux System Health Monitoring Toolkit
 
 A lightweight, dependency-free toolkit for monitoring the health of a Linux
 server: disk space, memory/swap, and systemd service status — with automatic
@@ -62,8 +62,8 @@ critical present) — handy for wiring into existing alerting systems.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/linux-server-health-toolkit.git
-cd linux-server-health-toolkit
+git clone https://github.com/<your-username>/LinuxGuard.git
+cd LinuxGuard
 ./install.sh
 ```
 
@@ -124,13 +124,13 @@ entries, e.g.:
 
 ```cron
 # Run all checks + generate report every day at 7:00 AM
-0 7 * * * /opt/linux-server-health-toolkit/scripts/run_all_checks.sh >> /opt/linux-server-health-toolkit/logs/cron.log 2>&1
+0 7 * * * /opt/linuxguard/scripts/run_all_checks.sh >> /opt/linuxguard/logs/cron.log 2>&1
 ```
 
 ## Project Structure
 
 ```
-linux-server-health-toolkit/
+linuxguard/
 ├── README.md
 ├── LICENSE
 ├── .gitignore
@@ -166,7 +166,9 @@ linux-server-health-toolkit/
 
 ## Author
 
-**Jahnavi A Reddy**
+**Sohail Ansari**
+
+Adapted from the original project by Jahnavi A Reddy.
 
 ## License
 

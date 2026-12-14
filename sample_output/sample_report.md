@@ -30,4 +30,4 @@
 | nginx | active | ✅ OK |
 
 ---
-_Generated automatically by the Linux Server Health Check Toolkit._
+_Generated automatically by the LinuxGuard._
